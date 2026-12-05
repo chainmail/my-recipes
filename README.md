@@ -16,6 +16,7 @@ Recipes:
 * [Fried rice](savoury/asian/FriedRice.md)
 * [Pan fried chicken breast](savoury/pan-fried-chicken-breast.md)
 * [Pizza sauce](savoury/Pizza-sauce.md)
+* [Rich Lasagne](savoury/ai-rich-lasagne.md)
 
 ### Indian
 * [AI chicken jalfrezi](savoury/indian/ai-chicken-jalfrezi.md)
