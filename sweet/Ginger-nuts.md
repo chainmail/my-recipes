@@ -1,13 +1,13 @@
 ## From: https://mymorningmocha.com/ginger-biscuit-recipe/#recipe
 ## Is vegetarian and can be vegan (margarine)
 
-230 g Self-Raising Flour
-3 tbsp Ground Ginger (Buy from Indian supermarkets, it's cheap!)
-2 tsp cinnamon
-130 g Light Brown Sugar (La Perruche)
-2 tbsp Golden Syrup (or make your own: https://mymorningmocha.com/golden-syrup-substitutes/)
-125 g Margarine Or Butter (e.g. 1 margarine stick)
-1 tsp Bicarbonate Of Soda (Do not over do this!)
+* 230 g Self-Raising Flour
+* 3 tbsp Ground Ginger (Buy from Indian supermarkets, it's cheap!)
+* 2 tsp cinnamon
+* 130 g Light Brown Sugar (La Perruche)
+* 2 tbsp Golden Syrup (or make your own: https://mymorningmocha.com/golden-syrup-substitutes/)
+* 125 g Margarine Or Butter (e.g. 1 margarine stick)
+* 1 tsp Bicarbonate Of Soda (Do not over do this!)
 
 Instructions
 
