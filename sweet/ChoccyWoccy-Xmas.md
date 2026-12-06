@@ -1,21 +1,36 @@
-From: Kirstie at Christmas
+# Chilli enthused hot chocolate
 
-Chilli enthused hot chocolate
+## From: Kirstie at Christmas
+## Is vegetarian and can be vegan (oat milk)
 
-Ferment chilli in brine
-cut chillis, deseed couple of dazs ferment with 1l water 30g & black pepper
+### Fermented chilli
+* Make brine 1l water, 30g salt & some black pepper
+* Slice chilli lengthwise
+* Deseed and slice to about 2 inch pieces
+* Combine with brine in a sealed bottle and ferment for a couple of days
 
-Fine grated chocolate >60%
-Add cornflour & stir together
+### Dry ingredients
+* 100g Fine grated dark chocolate >= 60%
+* 25g Add cornflour & stir together
 
-cloves cardamom grated nutmeg, 1 star anise / ~12 pink peppercorns in a muslin, gently warm with milk
+Combine and set aside, keep cool
 
-add a teaspoon of fermented chilli brine, taste test for spice.
+### Spices
+* 4 cloves
+* 4 split cardamom
+* 0.5 tsp grated nutmeg
+* 1 star anise or
+* ~12 pink peppercorns (or 8 black peppercorns)
 
-remove spice bag
+Put these in a muslin or something similar
 
-add chocolate/flour mix and stir together, until ready.
+### Method
+* Gently warm 1l milk with the bag of spices for about 1 hour, do not boil.
+* Add a teaspoon of fermented chilli brine, taste test for spice.
+* Remove spice bag
+* Add chocolate/flour mix and stir together, until ready.
 
-Add a shot of tequila or spirit of choice to a mug, then hot chocolate on top.
+### To Serve
+* Add a shot of tequila or spirit of choice to a mug, then hot chocolate on top.
 
 
