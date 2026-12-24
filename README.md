@@ -14,9 +14,11 @@ Recipes:
 ### Various
 * [Black bean burgers](savoury/Black-bean-burgers.md)
 * [Fried rice](savoury/asian/FriedRice.md)
-* [Pan fried chicken breast](savoury/pan-fried-chicken-breast.md)
-* [Pizza sauce](savoury/Pizza-sauce.md)
-* [Rich Lasagne](savoury/ai-rich-lasagne.md)
+* [Pan fried chicken breast](savoury/general/pan-fried-chicken-breast.md)
+* [Pizza sauce](savoury/general/Pizza-sauce.md)
+* [Rich Lasagne](savoury/general/ai-rich-lasagne.md)
+* [Garlic green beans](savoury/general/green-beans-with-garlic.md)
+* [My stuffing](savoury/general/stuffing-a-la-fatly.md)
 
 ### Indian
 * [AI chicken jalfrezi](savoury/indian/ai-chicken-jalfrezi.md)
