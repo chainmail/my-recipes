@@ -2,12 +2,12 @@
 
 ## Ingredients
 
-3 Eggs
-240 ml oat milk
-140 g Flour
-0.5 cup Pecorino romano
-0.5 tsp salt
-0.5 tsp garlic powder
+* 3 Eggs
+* 240 ml oat milk
+* 140 g Flour
+* 0.5 cup Pecorino romano
+* 0.5 tsp salt
+* 0.5 tsp garlic powder
 
 ## Method
 Prep the tin with melted butter to prvent sticking
