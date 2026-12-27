@@ -3,8 +3,8 @@
 ## Ingredients
 
 3 Eggs
-1 cup oat milk
-1 cup Flour
+240 ml oat milk
+140 g Flour
 0.5 cup Pecorino romano
 0.5 tsp salt
 0.5 tsp garlic powder
