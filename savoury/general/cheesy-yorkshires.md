@@ -1,4 +1,4 @@
-# From a clip on you tube or something like that!
+# From: https://www.youtube.com/shorts/3Tupf1ETHYc although there are many, many copies. No one cares who was first!
 
 ## Ingredients
 
