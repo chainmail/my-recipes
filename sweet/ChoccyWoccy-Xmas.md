@@ -11,21 +11,20 @@
 
 ### Dry ingredients
 * 100g Fine grated dark chocolate >= 60%
-* 25g Add cornflour & stir together
+* 15g Add cornflour & stir together
 
 Combine and set aside, keep cool
 
 ### Spices
-* 4 cloves
-* 4 split cardamom
-* 0.5 tsp grated nutmeg
-* 1 star anise or
-* ~12 pink peppercorns (or 8 black peppercorns)
+* 15 cloves
+* 12 split cardamom
+* 1.5 tsp grated nutmeg
+* ~22 pink peppercorns (or 12 black peppercorns)
 
 Put these in a muslin or something similar
 
 ### Method
-* Gently warm 1l milk with the bag of spices for about 1 hour, do not boil.
+* Gently warm 1l milk with the bag of spices for atleast 1 hour, do not boil.
 * Add a teaspoon of fermented chilli brine, taste test for spice.
 * Remove spice bag
 * Add chocolate/flour mix and stir together, until ready.
